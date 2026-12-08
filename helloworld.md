@@ -1,12 +1,12 @@
-#read
+# read
 
 hello world.
 
-##sub head
+## sub head
 
 creating and deleted new branch 
 
-##just 
+## just 
 
 reviewing how git works
 
