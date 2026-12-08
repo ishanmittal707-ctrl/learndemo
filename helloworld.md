@@ -3,9 +3,7 @@
 hello world.
 
 ##sub head
-hey there
-made changes
-now going to review settle conflict
+creating andf deleted new branch 
 
 ##just 
 reviewing how git works
