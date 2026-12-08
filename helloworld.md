@@ -3,7 +3,13 @@
 hello world.
 
 ##sub head
-creating andf deleted new branch 
+
+creating and deleted new branch 
 
 ##just 
+
 reviewing how git works
+
+## git
+
+edited file on gtihub
